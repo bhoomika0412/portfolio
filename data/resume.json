@@ -1,5 +1,5 @@
 {
-  "profile": {"name": "Bhoomika M", "title": "Information Science Engineering Student", "location": "Bengaluru, India", "email": "bhumikabhumi0412@gmail.com", "phone": "9900086734", "linkedin": "https://linkedin.com/in/bhoomika0412", "github": "https://github.com/bhoomika0412", "image": "assets/images/WhatsApp Image 2026-12-25 at 09.31.31.jpeg", "availability": "Open to internships"},
+  "profile": {"name": "Bhoomika M", "title": "Information Science Engineering Student", "location": "Bengaluru, India", "email": "bhumikabhumi0412@gmail.com", "phone": "9900086734", "linkedin": "https://linkedin.com/in/bhoomika0412", "github": "https://github.com/bhoomika0412", "image":"assets/images/profile-photo.jpg", "availability": "Open to internships"},
    "summary": "I am a passionate and aspiring Software Engineer currently pursuing my 5th semester in Information Science and Engineering at Don Bosco Institute of Technology, Bengaluru. I have a strong interest in software development, problem-solving, and building innovative technology-driven solutions.\n\nMy technical skills include Java, C, and JavaScript, along with knowledge of the MERN stack (MongoDB, Express.js, React.js, and Node.js). I am particularly interested in Java development, backend engineering, and full-stack web development.\n\nI enjoy turning ideas into functional, user-friendly applications and continuously exploring new technologies. Through academic projects, personal development, and hackathons, I aim to strengthen my technical abilities and gain practical experience.\n\nMy goal is to grow as a Software Engineer and contribute to developing efficient, scalable, and meaningful software solutions.",
   "stats": [
     {"value": "9.125", "label": "CGPA"},
@@ -34,40 +34,48 @@
   "education": [
     {"degree": "B.E. in Information Science and Engineering", "school": "Don Bosco Institute of Technology (VTU)", "location": "Bengaluru", "year": "5th Semester"}
   ],
+ {
+  "profile": {"name": "Bhoomika M", "title": "Information Science Engineering Student", "location": "Bengaluru, India", "email": "bhumikabhumi0412@gmail.com", "phone": "9900086734", "linkedin": "https://linkedin.com/in/bhoomika0412", "github": "https://github.com/bhoomika0412", "image": "assets/images/profile-photo.jpg", "availability": "Open to internships"},
+  "summary": "I am a passionate and aspiring Software Engineer currently pursuing my 5th semester in Information Science and Engineering at Don Bosco Institute of Technology, Bengaluru. I have a strong interest in software development, problem-solving, and building innovative technology-driven solutions.\n\nMy technical skills include Java, C, and JavaScript, along with knowledge of the MERN stack (MongoDB, Express.js, React.js, and Node.js). I am particularly interested in Java development, backend engineering, and full-stack web development.\n\nI enjoy turning ideas into functional, user-friendly applications and continuously exploring new technologies. Through academic projects, personal development, and hackathons, I aim to strengthen my technical abilities and gain practical experience.\n\nMy goal is to grow as a Software Engineer and contribute to developing efficient, scalable, and meaningful software solutions.",
+  "stats": [
+    {"value": "9.125", "label": "CGPA"},
+    {"value": "100+", "label": "LeetCode & Code360 problems"},
+    {"value": "Top 9", "label": "SIT Tumkur hackathon"}
+  ],
+  "services": [
+    {"icon": "layers", "title": "Web Development", "description": "MERN stack: MongoDB, Express.js, React and Node.js, with HTML, CSS and JavaScript."},
+    {"icon": "server", "title": "Databases", "description": "MongoDB and DBMS concepts."},
+    {"icon": "plug", "title": "Programming", "description": "Java, C, data structures, algorithms and OOP."},
+    {"icon": "cloud", "title": "Tools", "description": "Git, GitHub and VS Code."}
+  ],
+  "skills": [
+    {"name": "Java", "icon": "java"},
+    {"name": "C", "icon": "c"},
+    {"name": "JavaScript", "icon": "javascript"},
+    {"name": "HTML5", "icon": "html"},
+    {"name": "CSS3", "icon": "css"},
+    {"name": "MongoDB", "icon": "mongodb"},
+    {"name": "Express.js", "icon": "express"},
+    {"name": "React", "icon": "react"},
+    {"name": "Node.js", "icon": "node"},
+    {"name": "Git", "icon": "git"}
+  ],
+  "experience": [
+    {"role": "9th position", "company": "Hackathon conducted by SIT Tumkur", "dates": "", "location": "", "bullets": ["Secured 9th position."]},
+    {"role": "100+ problems solved", "company": "LeetCode and Code360", "dates": "", "location": "", "bullets": ["Solved 100+ problems, with Grandmaster rank on Code360."]},
+    {"role": "Hackathon participant", "company": "Scaler School of Technology", "dates": "", "location": "", "bullets": ["Took part in a hackathon."]},
+    {"role": "Volunteer", "company": "AWS Parallex", "dates": "", "location": "", "bullets": ["Volunteered at the event."]},
+    {"role": "Student Member", "company": "IEEE", "dates": "", "location": "", "bullets": ["IEEE member."]}
+  ],
+  "education": [
+    {"degree": "B.E. in Information Science and Engineering", "school": "Don Bosco Institute of Technology (VTU)", "location": "Bengaluru", "year": "5th Semester"}
+  ],
   "projects": [
-  {
-    "title": "APAAR Verify",
-    "category": "Web Platform",
-    "description": "APAAR ID-based student data management and verification platform for AICTE-approved institutions (SIH26263).",
-    "tags": ["APAAR ID", "SIH"],
-    "image": "assets/images/Apaar_Verify_no_border.png",
-    "url": "https://github.com/bhoomika0412/apaar-verify-sih"
-  },
-  {
-    "title": "Wanderlust",
-    "category": "Full Stack",
-    "description": "Travel and stay booking platform with listings, reviews, login and an interactive map.",
-    "tags": ["Full stack", "Passport.js"],
-    "image": "assets/images/Wanderlust.png",
-    "url": "https://github.com/bhoomika0412/Wanderlust"
-  },
-  {
-    "title": "SignLearn",
-    "category": "Learning",
-    "description": "A sign language learning assistant.",
-    "tags": ["Sign language"],
-    "image": "assets/images/SignLearn_Learn Sign Language with Ease.png",
-    "url": "https://github.com/bhoomika0412/SignLearn"
-  },
-  {
-    "title": "PulseX",
-    "category": "Web Project",
-    "description": "A smart healthcare platform that securely stores and manages missing patient records.",
-    "tags": ["Healthcare", "Patient Records"],
-    "image": "assets/images/PulseX Smart Health Companion.png",
-    "url": "https://github.com/bhoomika0412/pulsex"
-  }
-],
+    {"title": "APAAR Verify", "category": "Web Platform", "description": "APAAR ID-based student data management and verification platform for AICTE-approved institutions (SIH26263).", "tags": ["APAAR ID", "SIH"], "image": "assets/images/Apaar_Verify_no_border.png", "url": "https://github.com/bhoomika0412/apaar-verify-sih"},
+    {"title": "Wanderlust", "category": "Full Stack", "description": "Travel and stay booking platform with listings, reviews, login and an interactive map.", "tags": ["Full stack", "Passport.js"], "image": "assets/images/Wanderlust.png", "url": "https://github.com/bhoomika0412/Wanderlust"},
+    {"title": "SignLearn", "category": "Learning", "description": "A sign language learning assistant.", "tags": ["Sign language"], "image": "assets/images/SignLearn_ Learn Sign Language with Ease.png", "url": "https://github.com/bhoomika0412/SignLearn"},
+    {"title": "PulseX", "category": "Web Project", "description": "A smart healthcare platform that securely stores and manages missing patient records.", "tags": ["Healthcare", "Patient Records"], "image": "assets/images/PulseX Smart Health Companion.png", "url": "https://github.com/bhoomika0412/pulsex"}
+  ],
   "skillsGroups": [
     {"title": "Programming Languages", "items": ["Java", "C", "JavaScript"]},
     {"title": "MERN Stack", "items": ["MongoDB", "Express.js", "React", "Node.js"]},
