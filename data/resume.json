@@ -1,5 +1,5 @@
 {
-  "profile": {"name": "Bhoomika M", "title": "Information Science Engineering Student", "location": "Bengaluru, India", "email": "bhumikabhumi0412@gmail.com", "phone": "9900086734", "linkedin": "https://linkedin.com/in/bhoomika0412", "github": "https://github.com/bhoomika0412", "image": "assets/images/profile-photo.jpg", "availability": "Open to internships"},
+  "profile": {"name": "Bhoomika M", "title": "Information Science Engineering Student", "location": "Bengaluru, India", "email": "bhumikabhumi0412@gmail.com", "phone": "9900086734", "linkedin": "https://linkedin.com/in/bhoomika0412", "github": "https://github.com/bhoomika0412", "image": "assets/images/profile-photo (2).jpg", "availability": "Open to internships"},
   "summary": "I am a passionate and aspiring Software Engineer currently pursuing my 5th semester in Information Science and Engineering at Don Bosco Institute of Technology, Bengaluru. I have a strong interest in software development, problem-solving, and building innovative technology-driven solutions.\n\nMy technical skills include Java, C, and JavaScript, along with knowledge of the MERN stack (MongoDB, Express.js, React.js, and Node.js). I am particularly interested in Java development, backend engineering, and full-stack web development.\n\nI enjoy turning ideas into functional, user-friendly applications and continuously exploring new technologies. Through academic projects, personal development, and hackathons, I aim to strengthen my technical abilities and gain practical experience.\n\nMy goal is to grow as a Software Engineer and contribute to developing efficient, scalable, and meaningful software solutions.",
   "stats": [
     {"value": "9.125", "label": "CGPA"},
@@ -24,19 +24,64 @@
     {"name": "Node.js", "icon": "node"},
     {"name": "Git", "icon": "git"}
   ],
-   "experience": [
-    {"role": "9th position", "company": "Hackathon conducted by SIT Tumkur", "dates": "", "location": "", "bullets": ["Secured 9th position in the hackathon, applying problem-solving skills to a time-bound challenge."]},
-    {"role": "100+ problems solved", "company": "LeetCode and Code360", "dates": "", "location": "", "bullets": ["Solved 100+ coding problems and earned Grandmaster rank on Code360, strengthening my problem-solving skills."]},
-    {"role": "Hackathon participant", "company": "Scaler School of Technology", "dates": "", "location": "", "bullets": ["Participated in a hackathon, gaining hands-on experience in building ideas under time limits."]},
-    {"role": "Volunteer", "company": "AWS Parallex", "dates": "", "location": "", "bullets": ["Volunteered at the event, supporting its activities and learning from the tech community."]},
-    {"role": "Student Member", "company": "IEEE", "dates": "", "location": "", "bullets": ["Student member of IEEE, with an interest in learning about new technologies."]}
-  ],
+  "experience": [
+  {
+    "role": "9th Place – Hackathon",
+    "company": "SIT Tumkur",
+    "dates": "",
+    "location": "Tumkur, India",
+    "bullets": [
+      "Secured 9th position in a competitive hackathon by developing a solution to a real-world problem.",
+      "Demonstrated problem-solving, teamwork, and the ability to work effectively under time constraints."
+    ]
+  },
+  {
+    "role": "100+ Coding Problems Solved",
+    "company": "LeetCode & Code360",
+    "dates": "",
+    "location": "",
+    "bullets": [
+      "Solved 100+ coding problems across different topics, strengthening Data Structures and Algorithms.",
+      "Achieved Grandmaster rank on Code360, improving logical thinking and coding efficiency."
+    ]
+  },
+  {
+    "role": "Hackathon Participant",
+    "company": "Scaler School of Technology",
+    "dates": "",
+    "location": "",
+    "bullets": [
+      "Participated in a hackathon, collaborating with peers to develop innovative solutions.",
+      "Gained hands-on experience in rapid prototyping, teamwork, and idea implementation."
+    ]
+  },
+  {
+    "role": "Event Volunteer",
+    "company": "AWS Parallex",
+    "dates": "",
+    "location": "",
+    "bullets": [
+      "Volunteered at the event, supporting event activities and coordination.",
+      "Interacted with the tech community and gained exposure to technical events and networking."
+    ]
+  },
+  {
+    "role": "Student Member",
+    "company": "IEEE",
+    "dates": "",
+    "location": "",
+    "bullets": [
+      "Joined IEEE as a student member to stay connected with the engineering community.",
+      "Interested in exploring emerging technologies and participating in technical learning opportunities."
+    ]
+  }
+],
   "education": [
     {"degree": "B.E. in Information Science and Engineering", "school": "Don Bosco Institute of Technology (VTU)", "location": "Bengaluru", "year": "5th Semester"}
   ],
   "projects": [
     {"title": "APAAR Verify", "category": "Web Platform", "description": "APAAR ID-based student data management and verification platform for AICTE-approved institutions (SIH26263).", "tags": ["APAAR ID", "SIH"], "image": "assets/images/Apaar_Verify_no_border.png", "url": "https://github.com/bhoomika0412/apaar-verify-sih"},
-    {"title": "Wanderlust", "category": "Full Stack", "description": "Travel and stay booking platform with listings, reviews, login and an interactive map.", "tags": ["Full stack", "Passport.js"], "image": "assets/images/Wanderlust.png", "url": "https://github.com/bhoomika0412/Wanderlust"},
+    {"title": "Wanderlust", "category": "Full Stack", "description": "Travel and stay booking platform with listings, reviews, login and an interactive map.", "tags": ["Full stack", "Passport.js"], "image": "assets/images/wanderlust.jpg", "url": "https://github.com/bhoomika0412/Wanderlust"},
     {"title": "SignLearn", "category": "Learning", "description": "A sign language learning assistant.", "tags": ["Sign language"], "image": "assets/images/SignLearn_ Learn Sign Language with Ease.png", "url": "https://github.com/bhoomika0412/SignLearn"},
     {"title": "PulseX", "category": "Web Project", "description": "A smart healthcare platform that securely stores and manages missing patient records.", "tags": ["Healthcare", "Patient Records"], "image": "assets/images/PulseX Smart Health Companion.png", "url": "https://github.com/bhoomika0412/pulsex"}
   ],
