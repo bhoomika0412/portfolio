@@ -1303,3 +1303,5 @@ body.lightbox-open {
 .contact-list a:hover {
     color: #a78bfa;
 }
+
+#summary { white-space: pre-line; }
