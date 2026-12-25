@@ -87,3 +87,5 @@ The PDF is stored at `assets/documents/John-Paul-Sargento-Resume.pdf`. Replace t
 ## Technical skill icons
 
 Technical skills use colored Devicon logos to match the reference style. The Devicon stylesheet is loaded from jsDelivr in `index.html`.
+
+.............
