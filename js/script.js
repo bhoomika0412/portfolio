@@ -79,6 +79,12 @@ const skillIcons = {
         className: "devicon-linux-plain colored",
         image: "https://cdn.simpleicons.org/linux/FCC624"
     },
+        java: { className: "devicon-java-plain colored", image: "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/java/java-original.svg" },
+    c: { className: "devicon-c-plain colored", image: "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/c/c-original.svg" },
+    html: { className: "devicon-html5-plain colored", image: "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" },
+    css: { className: "devicon-css3-plain colored", image: "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" },
+    mongodb: { className: "devicon-mongodb-plain colored", image: "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mongodb/mongodb-original.svg" },
+    express: { className: "devicon-express-original colored", image: "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/express/express-original.svg" },
     tailwind: {
         className: "devicon-tailwindcss-original colored",
         image: "https://cdn.simpleicons.org/tailwindcss/06B6D4"
