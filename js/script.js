@@ -270,6 +270,17 @@ function render() {
     $("#contactLinkedin").href = p.linkedin;
     $("#contactGithub").href = p.github;
     $("#contactEmailButton").href = `mailto:${p.email}`;
+        const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${p.email}`;
+    ["#profileEmail", "#emailLink", "#sidebarContact", "#contactEmail", "#contactEmailButton"].forEach(id => {
+        const link = $(id);
+        if (link) { link.href = gmail; link.target = "_blank"; link.rel = "noopener"; }
+    });
+
+    const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.location)}`;
+    ["#profileLocation", "#contactLocation"].forEach(id => {
+        const place = $(id);
+        if (place) place.innerHTML = `<a href="${map}" target="_blank" rel="noopener">${escapeHtml(p.location)}</a>`;
+    });
 
     $("#currentYear").textContent = new Date().getFullYear();
 }
